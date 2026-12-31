@@ -1,0 +1,68 @@
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1b4332, #2d6a4f, #40916c);
+  color: #f9e3bc; /* Soft cream text so it pops */
+}
+.about__button {
+  background-color: #b3e3ee;
+  color: #081c15;
+  padding: 10px 40px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    transform 0.1s ease,
+    box-shadow 0.1s ease;
+}
+
+.about__button:hover {
+  background-color: #95d5b2;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 43, 60, 0.6);
+}
+
+.about__button:active {
+  background-color: #40916c;
+  transform: translateY(2px);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.site-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.profile-banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.footer {
+  margin-top: auto;
+  padding: 20px 16px;
+  text-align: center;
+  background-color: #f9e3bc;
+  padding: 5px;
+  color: #081c15;
+}
